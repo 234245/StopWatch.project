@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock and Stopwatch</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Digital Clock</h1>
+
+        <!-- Actual Watch -->
+        <div class="watch">
+
+            <div class="hand hour" id="hourHand"></div>
+            <div class="hand minute" id="minuteHand"></div>
+            <div class="hand second" id="secondHand"></div>
+
+            <div class="center"></div>
+
+        </div>
+
+        <!-- Digital Time -->
+        <div id="clock">00:00:00</div>
+
+
+        <h1>Stopwatch</h1>
+
+        <div id="stopwatch">00:00:00</div>
+
+        <button onclick="startStopwatch()">Start</button>
+        <button onclick="stopStopwatch()">Stop</button>
+        <button onclick="resetStopwatch()">Reset</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
